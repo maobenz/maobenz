@@ -565,6 +565,35 @@ footer {
 	font-size: 0.78rem;
 }
 
+.internship + .internship {
+	margin-top: 1.5rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--line);
+}
+
+.internship-heading {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0.25rem 1rem;
+}
+
+.internship-heading h3,
+.internship-dates {
+	margin: 0;
+}
+
+.internship-dates,
+.internship-collaborators {
+	color: var(--muted);
+	font-size: 0.92rem;
+}
+
+.internship-collaborators {
+	margin: 0.4rem 0 0.6rem;
+}
+
 .talk-list {
 	margin: 0;
 	padding: 0;
