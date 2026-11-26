@@ -494,7 +494,8 @@ footer {
 	transform: scale(1.025);
 }
 
-.publication-image .anyflow-preview {
+.publication-image .anyflow-preview,
+.publication-image .play2evolve-preview {
 	padding: 0.5rem;
 	object-fit: contain;
 }
